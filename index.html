@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard del Servidor</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Socket.IO -->
+    <script src="/socket.io/socket.io.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dashboard Monitoreo del Servidor</h1>
+        <p>Monitoreo en tiempo real</p>
+        <p>GARCIA MEJIA DANIELA SARAHI</p>
+    </header>
+
+    <section class="alerts" id="alerts"></section>
+
+    <section class="grid">
+        <div class="card">
+            <h3>Uso de CPU</h3>
+            <canvas id="cpuChart"></canvas>
+        </div>
+
+        <div class="card">
+            <h3>Uso de Memoria RAM</h3>
+            <canvas id="ramChart"></canvas>
+        </div>
+    </section>
+
+    <section class="metrics">
+        <div class="metric" id="uptime"> Uptime: --</div>
+        <div class="metric" id="cores"> Núcleos CPU: --</div>
+        <div class="metric" id="totalRam">RAM Total: --</div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
